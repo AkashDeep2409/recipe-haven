@@ -1,6 +1,6 @@
 # Recipe Haven — Online Recipe Sharing Platform
 
-Java web application starter for GUVI Review 1 using Java 17+, Jakarta Servlets/JSP, JDBC, MySQL, Maven, HTML, CSS, and JavaScript.
+Java web application starter for GUVI Review 2 using Java 17+, Jakarta Servlets/JSP, JDBC, MySQL, Maven, HTML, CSS, and JavaScript.
 
 ## Features
 - Registration and login with BCrypt password hashing
